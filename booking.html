@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Consultation - CosmiQ Clinic Agra</title>
+  <meta name="description" content="Schedule a clinical dermatology, hair restoration, or mind wellness consultation with Dr. Harmeet Kaur at CosmiQ Clinic, Kamla Nagar, Agra.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Sticky Luxury Navigation -->
+  <header class="header-nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        COSMIQ<span>CLINIC</span><div class="accent-dot"></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Before & After</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="booking.html" class="active">Book consultation</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-drawer">
+    <ul class="mobile-nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Before & After</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li class="mt-md"><a href="booking.html" class="btn-nav" style="color: var(--color-text-light); border-color: var(--color-text-light);">Book Appointment</a></li>
+    </ul>
+  </div>
+
+  <!-- Booking Multi-step Form Page Layout -->
+  <section class="booking-page-layout">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom: var(--space-lg);">
+        <span class="label-mono">Schedule Consultation</span>
+        <h1>Begin Your Wellness Journey</h1>
+        <p class="mt-md" style="max-width: 500px; margin-left: auto; margin-right: auto;">Fill out our secure clinical booking form to request an appointment slot with Dr. Harmeet Kaur.</p>
+      </div>
+
+      <div class="booking-card reveal">
+        <!-- Progress Stepper -->
+        <div class="stepper">
+          <div class="step-node active">1</div>
+          <div class="step-node">2</div>
+          <div class="step-node">3</div>
+        </div>
+
+        <form id="booking-form">
+          <input type="hidden" id="selected-service" value="">
+
+          <!-- Step 1: Select Service -->
+          <div class="form-step active">
+            <h3 class="form-step-title">Select Treatment Interest</h3>
+            <p style="font-size: 0.9rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">What service are you seeking consultation for today?</p>
+            
+            <div class="booking-options-grid">
+              <div class="option-box" data-value="Laser & Skin Resurfacing">
+                <div class="option-box-title">Laser & Resurfacing</div>
+                <p style="font-size: 0.75rem; color: var(--color-text-muted);">Acne scars, fractional CO2, laser hair</p>
+              </div>
+              <div class="option-box" data-value="Hair Loss & Restoration">
+                <div class="option-box-title">Hair Loss & Restoration</div>
+                <p style="font-size: 0.75rem; color: var(--color-text-muted);">GFC, PRP, scalp restoration</p>
+              </div>
+              <div class="option-box" data-value="Facials & Peels">
+                <div class="option-box-title">Facials & Peels</div>
+                <p style="font-size: 0.75rem; color: var(--color-text-muted);">Hydrafacial, Cosmelan peels</p>
+              </div>
+              <div class="option-box" data-value="Injectables & Cosmetic">
+                <div class="option-box-title">Injectables & Cosmetic</div>
+                <p style="font-size: 0.75rem; color: var(--color-text-muted);">Botox, dermal fillers, brow lift</p>
+              </div>
+              <div class="option-box" data-value="Corrective Dermatology">
+                <div class="option-box-title">Corrective Dermatology</div>
+                <p style="font-size: 0.75rem; color: var(--color-text-muted);">Keloids, skin tags, tattoo removal</p>
+              </div>
+              <div class="option-box" data-value="Pigmentary Disorders">
+                <div class="option-box-title">Pigmentary Disorders</div>
+                <p style="font-size: 0.75rem; color: var(--color-text-muted);">Vitiligo grafting, melasma clearance</p>
+              </div>
+              <div class="option-box" data-value="Psychiatry & Mind Wellness">
+                <div class="option-box-title">Psychiatry Consultation</div>
+                <p style="font-size: 0.75rem; color: var(--color-text-muted);">Discreet stress & mind wellness</p>
+              </div>
+            </div>
+            
+            <span class="error-text" id="service-error">Please select a service before proceeding.</span>
+
+            <div class="form-navigation">
+              <div></div> <!-- Spacer -->
+              <button type="button" class="btn btn-primary btn-next">Next Step <span class="btn-arrow">→</span></button>
+            </div>
+          </div>
+
+          <!-- Step 2: Contact Info -->
+          <div class="form-step">
+            <h3 class="form-step-title">Patient Contact Details</h3>
+            <p style="font-size: 0.9rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">Please provide your accurate contact credentials for registration.</p>
+
+            <div class="form-group">
+              <label for="client-name">Full Name *</label>
+              <input type="text" id="client-name" class="form-control" placeholder="e.g., Neha Sharma" required autocomplete="name">
+              <span class="error-text" id="name-error">Please enter your full name.</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="client-phone">Phone Number *</label>
+              <input type="tel" id="client-phone" class="form-control" placeholder="e.g., +91 98765 43210" required autocomplete="tel">
+              <span class="error-text" id="phone-error">Please enter a valid 10-digit phone number.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="client-email">Email Address</label>
+              <input type="email" id="client-email" class="form-control" placeholder="e.g., neha@example.com" autocomplete="email">
+              <span class="error-text" id="email-error">Please enter a valid email address.</span>
+            </div>
+
+            <div class="form-navigation">
+              <button type="button" class="btn btn-secondary btn-back">← Back</button>
+              <button type="button" class="btn btn-primary btn-next">Next Step <span class="btn-arrow">→</span></button>
+            </div>
+          </div>
+
+          <!-- Step 3: Preferred Date & Time -->
+          <div class="form-step">
+            <h3 class="form-step-title">Schedule Preference</h3>
+            <p style="font-size: 0.9rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">Please select a preferred date and time. (Clinic hours: 12 PM - 6 PM, closed Sunday)</p>
+
+            <div class="form-group">
+              <label for="booking-date">Select Date *</label>
+              <input type="date" id="booking-date" class="form-control" required>
+              <span class="error-text" id="date-error">Please select a valid date (clinic is closed on Sundays).</span>
+            </div>
+
+            <div class="form-group">
+              <label for="booking-time">Select Time Slot *</label>
+              <select id="booking-time" class="form-control" required>
+                <option value="" disabled selected>Choose a slot</option>
+                <option value="12:00 PM">12:00 PM – 01:00 PM</option>
+                <option value="01:00 PM">01:00 PM – 02:00 PM</option>
+                <option value="02:00 PM">02:00 PM – 03:00 PM</option>
+                <option value="03:00 PM">03:00 PM – 04:00 PM</option>
+                <option value="04:00 PM">04:00 PM – 05:00 PM</option>
+                <option value="05:00 PM">05:00 PM – 06:00 PM</option>
+              </select>
+              <span class="error-text" id="time-error">Please select a time slot.</span>
+            </div>
+
+            <p style="font-size: 0.75rem; color: var(--color-text-muted); margin-bottom: var(--space-sm);">Note: Slots are requests. Our clinic desk will finalize scheduling over call or WhatsApp.</p>
+
+            <div class="form-navigation">
+              <button type="button" class="btn btn-secondary btn-back">← Back</button>
+              <button type="submit" class="btn btn-primary" id="btn-submit">Submit Request <span class="btn-arrow">→</span></button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Booking Success Page View (initially hidden) -->
+        <div id="booking-success-view" class="booking-success" style="display: none;">
+          <div class="booking-success-icon">✓</div>
+          <h2 style="font-size: 2rem; margin-bottom: var(--space-sm);">Consultation Request Sent</h2>
+          <p style="font-size: 1rem; color: var(--color-text-muted); max-width: 500px; margin: 0 auto var(--space-md);">
+            Thank you! Your credentials and preferred date slot have been logged. To guarantee immediate slot booking, click the button below to message our front desk coordinator directly on WhatsApp.
+          </p>
+          
+          <a href="#" id="whatsapp-confirm-btn" class="btn btn-terracotta" target="_blank" rel="noopener noreferrer" style="margin-bottom: var(--space-md);">
+            Confirm Via WhatsApp <span class="btn-arrow">→</span>
+          </a>
+
+          <div style="border-top: 1px solid var(--border-color); padding-top: var(--space-md); text-align: left; margin-top: var(--space-md);">
+            <h4 style="font-family: var(--font-sans); font-weight: bold; margin-bottom: 0.5rem; text-transform: uppercase; color: var(--color-gold); font-size: 0.8rem;">Clinic Location Reminder</h4>
+            <p style="font-size: 0.9rem;">
+              <strong>Address:</strong> E-27, Pani Ki Tanki Rd, near Hridyam Hospital, Professors Colony, Ghatwasan, Kamla Nagar, Agra – 282004
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky WhatsApp CTA -->
+  <a href="https://wa.me/919045166924?text=Hi%20CosmiQ%20Clinic,%20I%20would%20like%20to%20inquire%20about%20a%20skin/hair%20consultation." class="whatsapp-sticky" target="_blank" rel="noopener noreferrer">
+    <svg class="whatsapp-icon" viewBox="0 0 448 512">
+      <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+    </svg>
+    <span>WhatsApp Booking</span>
+  </a>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="color: var(--color-text-light);">
+          COSMIQ<span>CLINIC</span><div class="accent-dot"></div>
+        </a>
+        <p class="mt-md" style="font-size: 0.9rem;">Agra's premium skin and mind wellness center, prioritizing luxury care, patient comfort, and clinical perfection.</p>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>Sitemap</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services Hub</a></li>
+          <li><a href="gallery.html">Before & After</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="booking.html">Book Appointment</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Medical Disclaimer</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>The Skin Journal</h4>
+        <p style="font-size: 0.85rem; margin-bottom: 1rem;">Subscribe to receive Dr. Harmeet Kaur's seasonal skincare guides and medical tech updates.</p>
+        <form class="footer-newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+          <input type="email" placeholder="Your Email" class="footer-newsletter-input" required aria-label="Newsletter email input">
+          <button type="submit" class="footer-newsletter-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <div>© 2026 CosmiQ Clinic. All Rights Reserved.</div>
+      <div>Website by Premium Studio. Registration No: UP/MED/12459</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script>
+    // Set minimum date picker to local today
+    const dateInput = document.getElementById('booking-date');
+    if (dateInput) {
+      const local = new Date();
+      const offset = local.getTimezoneOffset();
+      const localDate = new Date(local.getTime() - (offset * 60 * 1000));
+      const today = localDate.toISOString().split('T')[0];
+      dateInput.min = today;
+    }
+  </script>
+</body>
+</html>

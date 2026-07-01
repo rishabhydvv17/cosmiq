@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinical Skin, Hair & Mind Services - CosmiQ Clinic Agra</title>
+  <meta name="description" content="Explore advanced clinical dermatology, laser hair reduction, non-surgical cosmetics, hair restoration, and mind wellness at CosmiQ Clinic Agra.">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Schema.org FAQ structured data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Laser Hair Reduction safe and permanent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Laser hair reduction targets melanin in the hair root to disable growth permanently. It is FDA-approved and entirely safe when performed using clinical settings tailored to your skin tone by Dr. Harmeet Kaur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between GFC and PRP for hair loss?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PRP (Platelet-Rich Plasma) separates growth factors along with other cells from your blood. GFC (Growth Factor Concentrate) is a next-generation therapy where growth factors are pre-activated and isolated in a lab setting, yielding more consistent, highly concentrated, and pain-free results."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there downtime for MNRF (Microneedling RF)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MNRF causes mild skin redness and sandpaper-like dry texture for 24 to 48 hours. Most patients return to light activities and makeup application after 1-2 days, with collagen remodeling results showing in 3-4 weeks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does psychiatry connect with dermatology treatments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chronic skin disorders or hair loss can cause distress and lower self-esteem. Conversely, high stress releases cortisol, triggering acne and eczema flares. By addressing both clinical skin pathologies and psychological stressors, we create a more stable, long-lasting recovery."
+          }
+        }
+      ]
+    }
+  </script>
+  <style>
+    /* Styling for Services Page Specifics */
+    .services-nav-strip {
+      background-color: var(--bg-secondary);
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 75px;
+      z-index: 100;
+      padding: 0.75rem 0;
+      overflow-x: auto;
+      white-space: nowrap;
+      -webkit-overflow-scrolling: touch;
+    }
+    .services-nav-strip::-webkit-scrollbar {
+      display: none;
+    }
+    .services-nav-links {
+      display: flex;
+      gap: var(--space-md);
+      justify-content: center;
+      list-style: none;
+      padding: 0 var(--space-md);
+    }
+    .services-nav-links a {
+      font-size: 0.85rem;
+      font-family: var(--font-mono);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--color-text-muted);
+    }
+    .services-nav-links a:hover {
+      color: var(--color-text);
+    }
+
+    .service-detail-block {
+      border-bottom: 1px solid var(--border-color);
+    }
+    .service-detail-block:nth-child(even) {
+      background-color: var(--bg-secondary);
+    }
+
+    /* Accordion FAQ Styling */
+    .faq-container {
+      max-width: 800px;
+      margin: var(--space-lg) auto 0;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border-color);
+      padding: var(--space-sm) 0;
+    }
+    .faq-question {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 400;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+    .faq-question::after {
+      content: "+";
+      font-family: var(--font-sans);
+      font-size: 1.5rem;
+      color: var(--color-gold);
+      transition: transform 0.3s;
+    }
+    .faq-item.active .faq-question::after {
+      transform: rotate(45deg);
+    }
+    .faq-answer {
+      font-size: 0.95rem;
+      color: var(--color-text-muted);
+      margin-top: var(--space-xs);
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s var(--ease-out-expo), opacity 0.4s;
+      opacity: 0;
+    }
+    .faq-item.active .faq-answer {
+      max-height: 200px;
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Luxury Navigation -->
+  <header class="header-nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        COSMIQ<span>CLINIC</span><div class="accent-dot"></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="gallery.html">Before & After</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="booking.html" class="btn-nav">Book consultation</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-drawer">
+    <ul class="mobile-nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Before & After</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li class="mt-md"><a href="booking.html" class="btn-nav" style="color: var(--color-text-light); border-color: var(--color-text-light);">Book Appointment</a></li>
+    </ul>
+  </div>
+
+  <!-- Services Hero Section -->
+  <section class="services-hero section-padding" style="padding-top: 160px; background-color: var(--bg-primary);">
+    <div class="container text-center reveal">
+      <span class="label-mono">Clinical Treatments</span>
+      <h1>Our Medical Specialties</h1>
+      <p class="mt-md" style="max-width: 600px; margin-left: auto; margin-right: auto;">
+        From non-invasive lasers and precision injectables to clinical hair restoration and holistic psychiatric support. Select a category below to explore details.
+      </p>
+    </div>
+  </section>
+
+  <!-- Anchor Navigation Strip -->
+  <div class="services-nav-strip">
+    <ul class="services-nav-links">
+      <li><a href="#laser">Laser & Resurfacing</a></li>
+      <li><a href="#hair">Hair Restoration</a></li>
+      <li><a href="#peels">Facials & Peels</a></li>
+      <li><a href="#cosmetic">Injectables & Cosmetics</a></li>
+      <li><a href="#corrective">Corrective Derm</a></li>
+      <li><a href="#pigmentary">Pigmentary Disorders</a></li>
+      <li><a href="#mind">Mind Wellness</a></li>
+    </ul>
+  </div>
+
+  <!-- Service Detail Blocks -->
+  
+  <!-- 1. Laser & Skin Resurfacing Block -->
+  <section id="laser" class="service-detail-block section-padding">
+    <div class="container grid-2">
+      <div class="reveal">
+        <span class="label-mono">Skin Resurfacing</span>
+        <h2>Laser & Skin Resurfacing</h2>
+        <p class="mt-md" style="margin-bottom: var(--space-sm);">
+          Experience Agra's most advanced non-surgical skin resurfacing and laser therapies. We target pigment clearance, skin smoothing, and hair reduction using medical-grade precision settings calibrated for Indian skin profiles.
+        </p>
+        <p style="margin-bottom: var(--space-md);">
+          Our primary laser hair reduction features chilling-tip technology, ensuring a virtually painless experience for full-body, facial, and sensitive zones.
+        </p>
+        
+        <h4 style="font-family: var(--font-sans); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; color: var(--color-gold); margin-bottom: 0.5rem;">Procedure Details</h4>
+        <ul style="list-style: square; padding-left: 1.2rem; font-size: 0.95rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">
+          <li><strong>Treatments:</strong> Laser Hair Reduction, Q-Switch Laser, Fractional CO2, MNRF, Anti-Aging Laser, Pigmentation Laser, IPL / Photofacial</li>
+          <li><strong>Recommended Sessions:</strong> 4 to 8 sessions (spaced 4-6 weeks apart)</li>
+          <li><strong>Downtime:</strong> Zero to 3 days (depending on laser depth)</li>
+        </ul>
+        <a href="booking.html" class="btn btn-primary">Book Laser Assessment</a>
+      </div>
+      <div class="reveal-right" style="aspect-ratio: 4/3; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color);">
+        <img src="assets/images/clinic_lobby.png" alt="Clinical laser room setup at CosmiQ Clinic" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Hair Loss & Restoration Block (Left Image) -->
+  <section id="hair" class="service-detail-block section-padding">
+    <div class="container grid-2">
+      <div class="reveal-left" style="aspect-ratio: 4/3; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color);">
+        <img src="assets/images/skincare_texture.png" alt="Trichology hair growth textures" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <div class="reveal">
+        <span class="label-mono">Trichology & Hair Growth</span>
+        <h2>Hair Loss & Restoration</h2>
+        <p class="mt-md" style="margin-bottom: var(--space-sm);">
+          Alopecia, thinning, and stress-related hair fall require medical intervention at the root level. Dr. Harmeet Kaur specializes in clinical hair therapies that reactivate dormant follicles and improve scalp circulation.
+        </p>
+        <p style="margin-bottom: var(--space-md);">
+          We offer advanced GFC (Growth Factor Concentrate), PRP (Platelet-Rich Plasma), QR678 peptide injections, and low-level Laser Helmet Therapy to rebuild hair density without surgery.
+        </p>
+        
+        <h4 style="font-family: var(--font-sans); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; color: var(--color-gold); margin-bottom: 0.5rem;">Procedure Details</h4>
+        <ul style="list-style: square; padding-left: 1.2rem; font-size: 0.95rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">
+          <li><strong>Treatments:</strong> GFC, PRP, QR678, Mesotherapy, Hair Drips, Laser Helmet Therapy</li>
+          <li><strong>Recommended Sessions:</strong> 4 to 6 sessions (spaced monthly)</li>
+          <li><strong>Downtime:</strong> Minimal (mild scalp tenderness for 12 hours)</li>
+        </ul>
+        <a href="booking.html" class="btn btn-primary">Book Scalp Assessment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Facials & Peels Block -->
+  <section id="peels" class="service-detail-block section-padding">
+    <div class="container grid-2">
+      <div class="reveal">
+        <span class="label-mono">Complexion Refinement</span>
+        <h2>Clinical Facials & Peels</h2>
+        <p class="mt-md" style="margin-bottom: var(--space-sm);">
+          Restore your skin's natural glow and clear deep cellular impurities with customized medical facials and chemical exfoliation peels administered by trained clinical staff.
+        </p>
+        <p style="margin-bottom: var(--space-md);">
+          Our services include the global gold standard for hyperpigmentation - <strong>Cosmelan Treatment</strong>, deep-cleansing <strong>Hydrafacials</strong>, Red Carpet Glow Facial, and custom chemical peels for targeted results.
+        </p>
+        
+        <h4 style="font-family: var(--font-sans); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; color: var(--color-gold); margin-bottom: 0.5rem;">Procedure Details</h4>
+        <ul style="list-style: square; padding-left: 1.2rem; font-size: 0.95rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">
+          <li><strong>Treatments:</strong> Hydrafacial, Cosmelan, Red Carpet Facial, Chemical Peels, Medifacials, Derma Roll/Pen</li>
+          <li><strong>Recovery:</strong> Varies (Facials: zero downtime; Peels: 2-3 days dry skin flaking)</li>
+          <li><strong>Frequency:</strong> Monthly maintenance or structured treatment protocols</li>
+        </ul>
+        <a href="booking.html" class="btn btn-primary">Book Skin Assessment</a>
+      </div>
+      <div class="reveal-right" style="aspect-ratio: 4/3; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color);">
+        <img src="assets/images/skincare_texture.png" alt="Clinical facial procedure backdrop" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Injectables & Cosmetics Block (Left Image) -->
+  <section id="cosmetic" class="service-detail-block section-padding">
+    <div class="container grid-2">
+      <div class="reveal-left" style="aspect-ratio: 4/3; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color);">
+        <img src="assets/images/clinic_lobby.png" alt="Aesthetic facial injectables workspace" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <div class="reveal">
+        <span class="label-mono">Precision Artistry</span>
+        <h2>Injectables & Cosmetic</h2>
+        <p class="mt-md" style="margin-bottom: var(--space-sm);">
+          Enhance and define your natural features with our expert cosmetic injectables. Dr. Harmeet Kaur believes in a "less is more" philosophy, creating subtle, elegant, and balanced modifications that never look overdone.
+        </p>
+        <p style="margin-bottom: var(--space-md);">
+          We offer Botox (wrinkle reduction, masseter slimming), Dermal Fillers (lips, under-eye, jawline definition), PDO thread brow lifts, non-surgical facelifts, and skin boosters for deep, glass-skin hydration.
+        </p>
+        
+        <h4 style="font-family: var(--font-sans); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; color: var(--color-gold); margin-bottom: 0.5rem;">Procedure Details</h4>
+        <ul style="list-style: square; padding-left: 1.2rem; font-size: 0.95rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">
+          <li><strong>Treatments:</strong> Botox, Dermal Fillers, Threads, Skin Boosters, Lip Beautification, Brow Lift, Face Lift, Face Slimming, Exosomes</li>
+          <li><strong>Typical Duration:</strong> 30 to 60 minutes in-office</li>
+          <li><strong>Onset of Results:</strong> Botox (4-7 days); Fillers (Immediate)</li>
+        </ul>
+        <a href="booking.html" class="btn btn-primary">Book Facial Assessment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Corrective Dermatology Block -->
+  <section id="corrective" class="service-detail-block section-padding">
+    <div class="container grid-2">
+      <div class="reveal">
+        <span class="label-mono">Medical Dermatology</span>
+        <h2>Corrective Skin Procedures</h2>
+        <p class="mt-md" style="margin-bottom: var(--space-sm);">
+          CosmiQ Clinic handles core corrective dermatological surgeries. From skin tag, wart, and keloid removals to minor surgical correction of vitiligo lesions and deep scar treatments.
+        </p>
+        <p style="margin-bottom: var(--space-md);">
+          We also provide professional laser tattoo removals and skin biopsies for diagnostic clarity on chronic dermatological conditions.
+        </p>
+        
+        <h4 style="font-family: var(--font-sans); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; color: var(--color-gold); margin-bottom: 0.5rem;">Procedure Details</h4>
+        <ul style="list-style: square; padding-left: 1.2rem; font-size: 0.95rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">
+          <li><strong>Treatments:</strong> Skin Tag Removal, Keloid & Scar Treatment, Stretch Marks, Tattoo Removal, Skin Biopsy, Mole Treatment</li>
+          <li><strong>Anesthesia:</strong> Local anesthetic blocks applied for complete comfort</li>
+          <li><strong>Care:</strong> Custom post-procedure dressing and healing ointments supplied</li>
+        </ul>
+        <a href="booking.html" class="btn btn-primary">Book Corrective Excision</a>
+      </div>
+      <div class="reveal-right" style="aspect-ratio: 4/3; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color);">
+        <img src="assets/images/clinic_lobby.png" alt="Corrective surgery instruments at CosmiQ Clinic" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Pigmentary Disorders Block (Left Image) -->
+  <section id="pigmentary" class="service-detail-block section-padding">
+    <div class="container grid-2">
+      <div class="reveal-left" style="aspect-ratio: 4/3; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color);">
+        <img src="assets/images/skincare_texture.png" alt="Skin pigmentary disorders consultation visual" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <div class="reveal">
+        <span class="label-mono">Pigmentary Management</span>
+        <h2>Pigmentary Disorders</h2>
+        <p class="mt-md" style="margin-bottom: var(--space-sm);">
+          Manage stubborn pigment loss or dark patches under specialized medical guidance. Dr. Kaur utilizes advanced dermatological surgery and medical protocols for repigmentation.
+        </p>
+        <p style="margin-bottom: var(--space-md);">
+          We specialize in surgical grafting and target-oriented medical treatments for vitiligo, alongside deep clearance protocols for melasma and localized hyperpigmentation.
+        </p>
+        
+        <h4 style="font-family: var(--font-sans); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; color: var(--color-gold); margin-bottom: 0.5rem;">Procedure Details</h4>
+        <ul style="list-style: square; padding-left: 1.2rem; font-size: 0.95rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">
+          <li><strong>Treatments:</strong> Vitiligo Treatment, Vitiligo Surgery (grafting), Hyperpigmentation, Melasma Clearance</li>
+          <li><strong>Type:</strong> Target-oriented medical protocols and micro-grafting surgery</li>
+          <li><strong>Consultation:</strong> Detailed clinical screening is mandatory before planning surgical procedures</li>
+        </ul>
+        <a href="booking.html" class="btn btn-primary">Book Pigmentation Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Mind Wellness Block (Eucalyptus Accent) -->
+  <section id="mind" class="service-detail-block section-padding" style="background-color: #F0F4F1; border-bottom: 1px solid rgba(138, 154, 130, 0.15);">
+    <div class="container grid-2">
+      <div class="reveal">
+        <span class="label-mono" style="color: var(--color-sage);">Mind Sanctuary</span>
+        <h2 style="color: #1F2E24;">Psychiatry & Mind Wellness</h2>
+        <p class="mt-md" style="margin-bottom: var(--space-sm); color: #2C3E32;">
+          We believe biological skin health and mental stability walk hand in hand. Stress is not just a mental state; it is a major biological trigger for acne, eczema, hair loss, and psoriasis.
+        </p>
+        <p style="margin-bottom: var(--space-md); color: #2C3E32;">
+          CosmiQ Clinic offers professional, discreet psychiatric consultations and mental health wellness guidance. We address stress management, sleep disorders, anxiety, and self-confidence related to chronic skin conditions.
+        </p>
+        
+        <h4 style="font-family: var(--font-sans); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; color: var(--color-sage); margin-bottom: 0.5rem;">Procedure Details</h4>
+        <ul style="list-style: square; padding-left: 1.2rem; font-size: 0.95rem; color: #3C4E42; margin-bottom: var(--space-md);">
+          <li><strong>Treatments:</strong> Psychiatric consultations, stress management, sleep disorder guidance, anxiety support</li>
+          <li><strong>Discretion:</strong> 100% patient confidentiality and private charting records</li>
+          <li><strong>Ideal For:</strong> Patients with stress-triggered skin conditions or seeking general psychiatric support</li>
+        </ul>
+        <a href="booking.html" class="btn btn-sage">Book Psychiatric Consultation</a>
+      </div>
+      <div class="reveal-right" style="aspect-ratio: 4/3; border-radius: 12px; overflow: hidden; border: 1px solid rgba(138, 154, 130, 0.2);">
+        <img src="assets/images/skincare_texture.png" alt="Calming wellness abstract representing psychiatry integration" style="width: 100%; height: 100%; object-fit: cover; filter: hue-rotate(40deg) saturate(0.8);">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section section-padding" style="background-color: var(--bg-primary);">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="label-mono">Common Enquiries</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-container reveal">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <h3 class="faq-question">Is Laser Hair Reduction safe and permanent?</h3>
+          <p class="faq-answer">Yes. Laser hair reduction targets melanin in the hair root to disable growth permanently. It is FDA-approved and entirely safe when performed using clinical settings tailored to your skin tone by Dr. Harmeet Kaur.</p>
+        </div>
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <h3 class="faq-question">What is the difference between GFC and PRP for hair loss?</h3>
+          <p class="faq-answer">PRP (Platelet-Rich Plasma) separates growth factors along with other cells from your blood. GFC (Growth Factor Concentrate) is a next-generation therapy where growth factors are pre-activated and isolated in a lab setting, yielding more consistent, highly concentrated, and pain-free results.</p>
+        </div>
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <h3 class="faq-question">Is there downtime for MNRF (Microneedling RF)?</h3>
+          <p class="faq-answer">MNRF causes mild skin redness and sandpaper-like dry texture for 24 to 48 hours. Most patients return to light activities and makeup application after 1-2 days, with collagen remodeling results showing in 3-4 weeks.</p>
+        </div>
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <h3 class="faq-question">How does psychiatry connect with dermatology treatments?</h3>
+          <p class="faq-answer">Chronic skin disorders or hair loss can cause distress and lower self-esteem. Conversely, high stress releases cortisol, triggering acne and eczema flares. By addressing both clinical skin pathologies and psychological stressors, we create a more stable, long-lasting recovery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky WhatsApp CTA -->
+  <a href="https://wa.me/919045166924?text=Hi%20CosmiQ%20Clinic,%20I%20would%20like%20to%20inquire%20about%20a%20skin/hair%20consultation." class="whatsapp-sticky" target="_blank" rel="noopener noreferrer">
+    <svg class="whatsapp-icon" viewBox="0 0 448 512">
+      <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+    </svg>
+    <span>WhatsApp Booking</span>
+  </a>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="color: var(--color-text-light);">
+          COSMIQ<span>CLINIC</span><div class="accent-dot"></div>
+        </a>
+        <p class="mt-md" style="font-size: 0.9rem;">Agra's premium skin and mind wellness center, prioritizing luxury care, patient comfort, and clinical perfection.</p>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>Sitemap</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services Hub</a></li>
+          <li><a href="gallery.html">Before & After</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="booking.html">Book Appointment</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Medical Disclaimer</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>The Skin Journal</h4>
+        <p style="font-size: 0.85rem; margin-bottom: 1rem;">Subscribe to receive Dr. Harmeet Kaur's seasonal skincare guides and medical tech updates.</p>
+        <form class="footer-newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+          <input type="email" placeholder="Your Email" class="footer-newsletter-input" required aria-label="Newsletter email input">
+          <button type="submit" class="footer-newsletter-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <div>© 2026 CosmiQ Clinic. All Rights Reserved.</div>
+      <div>Website by Premium Studio. Registration No: UP/MED/12459</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Simple Accordion Interaction Logic
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+      const question = item.querySelector('.faq-question');
+      question.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+        faqItems.forEach(i => i.classList.remove('active'));
+        if (!isActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
